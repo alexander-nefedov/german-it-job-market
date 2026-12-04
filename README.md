@@ -17,6 +17,9 @@ Dieses End-to-End-Data-Analytics-Projekt untersucht diese Fragen anhand der amtl
 | Berichtsmonate | Datensätze | Berufliche Kategorien | Power-BI-Seiten |
 |---:|---:|---:|---:|
 | 71 | 8.712 | 64 | 6 |
+## Power BI Dashboard
+
+![IT-Arbeitsmarkt – Überblick](reports/images/dashboard_overview.png)
 
 ## Zentrale Erkenntnisse
 
